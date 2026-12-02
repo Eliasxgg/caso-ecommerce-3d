@@ -10,6 +10,14 @@ Este caso presenta primero **cómo estaba organizado el proyecto en la VPS y qu�
 
 ![Interfaz conservada en una demostración local](assets/01-inicio.jpg)
 
+## Utilidad del caso y aporte que puedo respaldar
+
+Reunir catálogo, cotización y pedido puede facilitar el seguimiento de una solicitud desde el cliente hasta la administración. Mi base permite apoyar configuración de la tienda y revisión del recorrido. La práctica guiada en Ubuntu y Docker también ayuda a comprender dónde revisar aplicación, datos y recursos; no acredita operación autónoma ni ventas reales.
+
+**Tareas y base técnica:** Practiqué acceso SSH, archivos y revisión de recursos en Ubuntu, y configuración guiada con Docker Compose, redes y volúmenes. Comprender proxy, aplicación, base, cotizador y correo permite orientar una revisión a la pieza correspondiente. La tienda me dio práctica en organizar información y comprobar el recorrido del cliente.
+
+**Cómo contrastarlo:** Arquitectura histórica y local diferenciadas, 14 capturas y recorridos documentados de catálogo, compra, solicitud STL, revisión administrativa, PDF y correo interno. Consulta también la participación y las limitaciones documentadas en este repositorio.
+
 ## De la idea a la tienda
 
 El proyecto evolucionó entre actividades de Comercio Electrónico y trabajos de Formulación y Evaluación de Proyectos. En estos últimos desarrollamos el problema, la propuesta de valor, el análisis del entorno y la planificación de la operación para el contexto salvadoreño.
